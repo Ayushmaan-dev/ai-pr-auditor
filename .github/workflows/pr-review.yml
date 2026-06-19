@@ -22,7 +22,7 @@ jobs:
       - name: Checkout
         # Downloads your repo code onto the runner
         # So it can access dist/index.js
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Run AI PR Auditor
         # 'uses: ./' means "run the Action defined in this repo"
